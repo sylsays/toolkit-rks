@@ -28,7 +28,7 @@ def menu_cek_integritas():
                 print(f"PERINGATAN: {nama_berkas} telah berubah!")
 
     except FileNotFoundError:
-        print(f"AMAN: {nama_berkas} tidak ditemukan.")
+        print(f"ERROR: {nama_berkas} tidak ditemukan.")
 
 
  #Soal 3
